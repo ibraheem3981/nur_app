@@ -38,7 +38,7 @@ Built with a focus on spiritual reflection and high-end design, Nur provides a s
 ### Installation
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/nur_app.git
+    git clone https://github.com/ibrahim3981/nur_app.git
     ```
 2.  Install dependencies:
     ```bash
