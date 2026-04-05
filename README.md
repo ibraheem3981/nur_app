@@ -29,6 +29,17 @@ Built with a focus on spiritual reflection and high-end design, Nur provides a s
 
 ---
 
+## 📱 Screenshots
+
+<p align="center">
+  <img src="assets/screenshot/photo_1_2026-04-05_15-53-03.jpg" width="200" />
+  <img src="assets/screenshot/photo_2_2026-04-05_15-53-03.jpg" width="200" />
+  <img src="assets/screenshot/photo_3_2026-04-05_15-53-03.jpg" width="200" />
+  <img src="assets/screenshot/photo_4_2026-04-05_15-53-03.jpg" width="200" />
+</p>
+
+---
+
 ## 🚀 Getting Started
 
 ### Prerequisites
